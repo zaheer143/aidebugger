@@ -1,7 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import CopyButton from "../components/CopyButton.jsx";
+import CopyButton from "../components/copyButton";
+
 
 const SUBJECTS = [
   { value: "auto", label: "Auto-detect" },
